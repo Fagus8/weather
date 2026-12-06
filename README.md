@@ -1,6 +1,6 @@
-# SkyResort — skyresort.ge
+# SkyResort — Georgia resort weather
 
-Live at [skyresort.ge](https://skyresort.ge). Weather for Georgia's mountain and seaside resorts, built with Angular 16.
+Live at [skyresort.skyresort.workers.dev](https://skyresort.skyresort.workers.dev). Weather for Georgia's mountain and seaside resorts, built with Angular 16.
 Available in Georgian, English and Russian (ngx-translate, texts in `src/assets/i18n/`).
 
 - Resorts (`/`, `/resort/:id`): Open-Meteo forecast and Marine APIs (7-day forecast, snow, water temperature).
