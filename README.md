@@ -46,3 +46,11 @@ src/
 | `npm start`     | Dev server at `http://localhost:4200/`      |
 | `npm run build` | Production build, output in `dist/skyresort/` |
 | `npm test`      | Unit tests (Karma)                          |
+
+## Author
+
+**Lasha Metreveli (ლაშა მეტრეველი)** — Full-Stack Developer
+
+- Portfolio: [fagus8.github.io](https://fagus8.github.io/)
+- LinkedIn: [linkedin.com/in/lashametreveli](https://www.linkedin.com/in/lashametreveli/)
+- GitHub: [Fagus8](https://github.com/Fagus8)
