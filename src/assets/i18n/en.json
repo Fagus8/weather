@@ -94,5 +94,6 @@
   "DAYS_SHORT": ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
   "MONTHS": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
   "FOOTER": "© 2026 SkyResort",
-  "DATA_SOURCE": "Weather data by"
+  "DATA_SOURCE": "Weather data by",
+  "MADE_BY": "Made by"
 }
