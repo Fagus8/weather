@@ -52,5 +52,5 @@ src/
 **Lasha Metreveli (ლაშა მეტრეველი)** — Full-Stack Developer
 
 - Portfolio: [fagus8.github.io](https://fagus8.github.io/)
-- LinkedIn: [linkedin.com/in/lashametreveli](https://www.linkedin.com/in/lashametreveli/)
+- LinkedIn: [linkedin.com/in/lasha-metreveli](https://www.linkedin.com/in/lasha-metreveli/)
 - GitHub: [Fagus8](https://github.com/Fagus8)
